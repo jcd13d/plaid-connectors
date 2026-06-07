@@ -1,0 +1,28 @@
+# Secrets — NEVER commit
+.env
+tokens.json
+.pending_link.json
+
+# Transaction data + snapshots (sensitive financial data)
+data/
+
+# Logs
+*.log
+sync.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
